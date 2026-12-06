@@ -348,7 +348,7 @@ Created and compiled by **Demiurgs**
 
 - Added Gold medal.<sup><a id="cite37"></a>[[37]](#ref37)</sup>
 
-**0.94? (09.05.2003):**
+**0.94.? (09.05.2003):**
 
 - Introduction of Uncover the Secrets of the Sky event and Box of Heaven. Box of Heaven could be obtained from any monster in-game during the event. Box of Heaven could drop several items including Rena, which is an ancient coin that was the currency of heaven.<sup><a id="cite20"></a>[[20]](#ref20)</sup>
 
@@ -358,17 +358,25 @@ Created and compiled by **Demiurgs**
 
 - Added Vault (Warehouse) lock function.<sup><a id="cite48"></a>[[48]](#ref48)</sup>
 
-**0.9? (20.06.2003):**
+**0.94.? (20.06.2003):**
 
 - Introduction of seal Tama-chan for the Japanese version of MU Online only. Located in the river-ditch at the Southern bridge of Lorencia.<sup><a id="cite28"></a>[[28]](#ref28), <a id="cite37"></a>[[37]](#ref37), <a id="cite447"></a>[[447]](#ref447)</sup>
   - Tama-chan seal was added to Atlans on 20.07.2003.<sup><a id="cite28"></a>[[28]](#ref28)</sup>
   - Tama-chan seal is based on a real story about a male bearded seal which was first spotted on August 7, 2002 near Maruko Bridge on Tama River in Tokyo. It became a national celebrity in Japan.<sup><a id="cite432"></a>[[432]](#ref432)</sup>
 
+**0.94m aka 0.94.13 (24.06.2003):**
+
+- Rena now can be sold or exchanged for Zen.<sup><a id="cite505"></a>[[505]](#ref505)</sup>
+
+**0.94o aka 0.94.15 (26.06.2003):**
+
+- Bug fix.<sup><a id="cite504"></a>[[504]](#ref504)</sup>
+
 **0.95d aka 0.95.4 (15.07.2003):**
 
 - Added map Icarus. Entry level requirement of 160.<sup><a id="cite21"></a>[[21]](#ref21), <a id="cite448"></a>[[496]](#ref496), <a id="cite496"></a>[[448]](#ref448), <a id="cite19"></a>[[19]](#ref19), <a id="cite20"></a>[[20]](#ref20), <a id="cite74"></a>[[74]](#ref74), <a id="cite62"></a>[[62]](#ref62), <a id="cite36"></a>[[36]](#ref36)</sup>
 
-- Introduction of 2<sup>nd</sup> Class Quest (Blade Knight, Soul Master, Muse Elf). Level requirement of 150.<sup><a id="cite21"></a>[[21]](#ref21), <a id="cite448"></a>[[448]](#ref448), <a id="cite20"></a>[[20]](#ref20)<a id="cite74"></a>[[74]](#ref74), <a id="cite36"></a>[[36]](#ref36)</sup>
+- Introduction of 2<sup>nd</sup> Class Quest (Blade Knight, Soul Master, Muse Elf) and NPC Sevina in Devias. Level requirement of 150.<sup><a id="cite21"></a>[[21]](#ref21), <a id="cite448"></a>[[448]](#ref448), <a id="cite20"></a>[[20]](#ref20)<a id="cite74"></a>[[74]](#ref74), <a id="cite36"></a>[[36]](#ref36)</sup>
 
 - Changes to Dark Wizard (DW) defense formula. Agility / 5 = 1 defense is changed to Agility / 4 = 1 defense.<sup><a id="cite21"></a>[[21]](#ref21)</sup>
 
@@ -378,7 +386,11 @@ Created and compiled by **Demiurgs**
 
 - Introduction of Horn of Dinorant.<sup><a id="cite21"></a>[[21]](#ref21), <a id="cite448"></a>[[448]](#ref448), <a id="cite62"></a>[[62]](#ref62)</sup>
 
-- Entry level requirement for Tarkan lowered from 140 to 130. Entry level requirement for Atlans lowered from 100 to 70. Entry level requirements for Losttower changed.<sup><a id="cite448"></a>[[448]](#ref448), <a id="cite21"></a>[[21]](#ref21)</sup>
+- Entry level requirement for Tarkan lowered from 140 to 130. Entry level requirement for Atlans lowered from 100 to 70. Entry level requirements for Losttower changed. Entry level requirements for Dungeon changed.<sup><a id="cite448"></a>[[448]](#ref448), <a id="cite21"></a>[[21]](#ref21), <a id="cite503"></a>[[503]](#ref503)</sup>
+
+**0.95.? (29.07.2003):**
+
+- Entering map Icarus while wearing Transformation ring is no longer possible.<sup><a id="cite506"></a>[[506]](#ref506)</sup>
   
 **0.95.? (06.08.2003):**
 
@@ -391,7 +403,8 @@ Created and compiled by **Demiurgs**
 
  **0.95.? (12.08.2003):**
 
-- Party level gap increased from 120 to 130.<sup><a id="cite49"></a>[[49]](#ref49)</sup>
+- Party level gap increased from 120 to 130. Increased party exp rates.<sup><a id="cite49"></a>[[49]](#ref49), <a id="cite507"></a>[[507]](#ref507)</sup>
+- The number of spawning 'Counterattack of the Golden Elite Troop' Dercons increased from 1 (in separate maps) to 2 (in separate maps).<sup><a id="cite507"></a>[[507]](#ref507)</sup>
 
 **0.95k aka 0.95.11 (26.08.2003):**
 
@@ -427,6 +440,26 @@ Created and compiled by **Demiurgs**
 
 - Added Impale skill (Horn of Uniria/Dinorant + Spear weapon for Dark Knight).<sup><a id="cite494"></a>[[494]](#ref494), <a id="cite23"></a>[[23]](#ref23), <a id="cite63"></a>[[63]](#ref63)</sup>
 
+- Guardian Angel damage absorbtion reduced from 30% to 20%.<sup><a id="cite494"></a>[[494]](#ref494), <a id="cite23"></a>[[23]](#ref23)</sup>
+
+- Changes to damage formula for Dark Knight (DK) and Magic Gladiator (MG).<sup><a id="cite494"></a>[[494]](#ref494), <a id="cite23"></a>[[23]](#ref23)</sup>
+
+- Changes to attack speed for Dark Wizard (DW).<sup><a id="cite494"></a>[[494]](#ref494), <a id="cite23"></a>[[23]](#ref23)</sup>
+
+- Increased attack speed of Crystal Staff (Dragon Soul Staff) from 20 to 25.<sup><a id="cite23"></a>[[23]](#ref23)</sup>
+
+- Increased attack speed of Grand Soul Gloves from 0 to 5.<sup><a id="cite23"></a>[[23]](#ref23)</sup>
+
+- Introduction of party member list at the top right corner.<sup><a id="cite23"></a>[[23]](#ref23)</sup>
+
+- Level requirement for Horn of Uniria changed from 33 to 25.<sup><a id="cite23"></a>[[23]](#ref23)</sup>
+
+**0.95.? (02.09.2003):**
+
+- Changes of stats to various weapons and sets.<sup><a id="cite508"></a>[[508]](#ref508)</sup>
+
+- Changes to damage formula for Fairy Elf (FE).<sup><a id="cite508"></a>[[508]](#ref508)</sup>
+
 **0.96.? (08.09.2003):**
 
 - Introduction of Blood Castle (BC) 1-6.<sup><a id="cite26"></a>[[26]](#ref26), <a id="cite25"></a>[[25]](#ref25), <a id="cite24"></a>[[24]](#ref24), <a id="cite37"></a>[[37]](#ref37), <a id="cite450"></a>[[450]](#ref450)</sup>
@@ -434,20 +467,41 @@ Created and compiled by **Demiurgs**
   - Jewel of Chaos is the prize for successfully finishing Blood Castle (BC).<sup><a id="cite26"></a>[[26]](#ref26), <a id="cite24"></a>[[24]](#ref24)</sup>
   
 - Added Divine Archangel weapons: Divine Sword of Archangel, Divine Staff of Archangel and Divine Crossbow of Archangel.<sup><a id="cite24"></a>[[24]](#ref24)</sup>
-  - They were added as rewards for top-ranked Blood Castle (BC) players in each server.<sup><a id="cite497"></a>[[497]](#ref497)</sup>
+  - They were added as rewards for top-ranked Blood Castle (BC) player in each server.<sup><a id="cite497"></a>[[497]](#ref497)</sup>
+  
+- Changes to Soul Barrier (Mana Shield aka MS) formula.<sup><a id="cite509"></a>[[509]](#ref509)</sup>
+
+- Introduction of 'Alt' item view toggle function.<sup><a id="cite509"></a>[[509]](#ref509)</sup>
+
+- Changes to party member list User Interface (UI) at the right top corner. Now character names that have been buffer by a Fairy Elf (FE) are colored green.<sup><a id="cite509"></a>[[509]](#ref509)</sup>
+
+**0.96f aka 0.96.6 (17.09.2003):**
+
+- Bug fixes.<sup><a id="cite510"></a>[[510]](#ref510)</sup>
 
 **06.10.2003:**
 
 - Global MU Online (GMO) Open BETA launched for Europe and the Americas. Version 0.95.0. The 'Commercial launch' (Grand Opening) of Global MU Online (GMO) was on the 13<sup>th</sup> October, 2003. First server Maya was launched on 13<sup>th</sup> October, 2003. Second server Wigle was launched on 3<sup>rd</sup> December, 2003.<sup><a id="cite27"></a>[[27]](#ref27), <a id="cite451"></a>[[451]](#ref451), <a id="cite76"></a>[[76]](#ref76)</sup>
   - N.B. Global MU Online (GMO) launched as version 0.95.0, but a significant portion of its content was initially disabled, including some of the maps and items from that version. The game caught up with the full content of the corresponding versions during Season 0. From Season 1 onward, its content matched the corresponding seasons of MU Korea.
 
-**0.96y aka 0.96.25 (27.10.2003):**
+**0.96p aka 0.96.16 (07.10.2003):**
+
+- Bug fixes.<sup><a id="cite511"></a>[[511]](#ref511)</sup>
+
+**0.96y aka 0.96.25 (28.10.2003):**
 
 - Addition of Dragon Spear, Elemental Mace, Rune Blade, Elemental Shield, Grand Soul Shield.<sup><a id="cite50"></a>[[50]](#ref50)</sup>
+- Blood Castle (BC) player entry limit changed from 10 to 15.<sup><a id="cite50"></a>[[50]](#ref50)</sup>
+- Introduction of skill Power Slash for Magic Gladiator (MG).<sup><a id="cite50"></a>[[50]](#ref50)</sup>
+- Changes to stats of various items, skills requirements and stats, character stat formulas.<sup><a id="cite50"></a>[[50]](#ref50)</sup>
 
 **0.97 aka 0.97.0 (30.10.2003):**
 
 - Divine Staff of Archangel reduced from taking up 5 slots to 4 slots in inventory.<sup><a id="cite51"></a>[[51]](#ref51)</sup>
+
+**0.97j aka 0.97.10 (04.11.2003):**
+
+- Changes to character stat formulas, Power Slash stats.<sup><a id="cite512"></a>[[512]](#ref512)</sup>
 
 **0.97p aka 0.97.16 (11.12.2003):**
 
@@ -469,13 +523,17 @@ Created and compiled by **Demiurgs**
 
 - Added Great Reign Crossbow.<sup><a id="cite52"></a>[[52]](#ref52), <a id="cite452"></a>[[452]](#ref452)</sup>
 
+- Changes to stats of various items, skills requirements and stats.<sup><a id="cite52"></a>[[52]](#ref52)</sup>
+
+- Changes to Fairy Elf (FE) damage formulas.<sup><a id="cite52"></a>[[52]](#ref52)</sup>
+
 - Updated graphics of original Divine set, Grand Soul set and Wings of Dragon (Devil Wings).<sup><a id="cite52"></a>[[52]](#ref52)</sup>
   - Grand Soul set color was changed from pink to white. Skirt was added on the back of the pants.
   - Divine set lost its yellow lines and became more pink. It also had veil added to pants. Boots had spikes added. Armor design changed at shoulders and biceps.
 
 **0.97r aka 0.97.18 (16.12.2003):**
 
-- Added Ring of Warrior (level 40).<sup><a id="cite53"></a>[[53]](#ref53), <a id="cite29"></a>[[29]](#ref29), <a id="cite30"></a>[[30]](#ref30), <a id="cite65"></a>[[65]](#ref65)</sup>
+- Added Ring of Hero (level 40).<sup><a id="cite53"></a>[[53]](#ref53), <a id="cite29"></a>[[29]](#ref29), <a id="cite30"></a>[[30]](#ref30), <a id="cite65"></a>[[65]](#ref65)</sup>
 
 - Introduction of White Wizard Invasion event.<sup><a id="cite53"></a>[[53]](#ref53), <a id="cite29"></a>[[29]](#ref29), <a id="cite30"></a>[[30]](#ref30), <a id="cite65"></a>[[65]](#ref65)</sup>
 
@@ -493,9 +551,23 @@ Created and compiled by **Demiurgs**
 
 - Added party member item acquisition notification messages in upper left corner.<sup><a id="cite55"></a>[[55]](#ref55)</sup>
 
-**0.98h aka 0.98.8 (09.03.2004):**
+- White Wizard Invasion event frequency changed from 6 times a day to 4 times a day.<sup><a id="cite55"></a>[[55]](#ref55)</sup>
 
-- Added Personal store.<sup><a id="cite56"></a>[[56]](#ref56), <a id="cite37"></a>[[37]](#ref37), <a id="cite67"></a>[[67]](#ref67)</sup>
+**0.98d aka 0.98.4  (12.02.2004):**
+
+- Added Olive of Love. Introduced as part of Valentine's Day event that ran from 13<sup>th</sup> February 2004 to 17<sup>th</sup> February 2004.<sup><a id="cite513"></a>[[513]](#ref513)</sup>
+
+**0.98e aka 0.98.5 (17.02.2004):**
+
+- Added Ring of Warrior (level 80).<sup><a id="cite514"></a>[[514]](#ref514)</sup>
+
+**0.98h aka 0.98.8 (16.03.2004):**
+
+- Added Personal store.<sup><a id="cite515"></a>[[515]](#ref515), <a id="cite56"></a>[[56]](#ref56), <a id="cite37"></a>[[37]](#ref37), <a id="cite67"></a>[[67]](#ref67)</sup>
+
+- Blood Castle (BC) entrance limited to 6 times a day.<sup><a id="cite516"></a>[[516]](#ref516), <a id="cite56"></a>[[56]](#ref56)</sup>
+
+- Added Potion of Love.<sup><a id="cite56"></a>[[56]](#ref56)</sup>
 
 **0.98r aka 0.98.18 (09.04.2004):**
 
@@ -513,7 +585,7 @@ Created and compiled by **Demiurgs**
 
 - Introduction of Ancient Set items: Warrior Leather set, Hyperion Bronze set, Eplete Scale set, Garuda Brass set, Kantata Plate set, Hyon Dragon set, Apollo Pad set, Evis Bone set, Heras Sphinx set, Anubis Legendary set, Ceto Vine set, Gaia Silk set, Odin Wind set, Argo Spirit set, Gywen Guardian set, Gaion Atlans set.<sup><a id="cite97"></a>[[97]](#ref97), <a id="cite22"></a>[[22]](#ref22), <a id="cite33"></a>[[33]](#ref33), <a id="cite68"></a>[[68]](#ref68), <a id="cite69"></a>[[69]](#ref69)</sup>
 
-- Introduction of Chaos Castle (CC) 1-6.<sup><a id="cite97"></a>[[97]](#ref97), <a id="cite22"></a>[[22]](#ref22), <a id="cite34"></a>[[34]](#ref34)</sup>
+- Introduction of Chaos Castle (CC) 1-6.<sup><a id="cite517"></a>[[517]](#ref517), <a id="cite97"></a>[[97]](#ref97), <a id="cite22"></a>[[22]](#ref22), <a id="cite34"></a>[[34]](#ref34)</sup>
 
 - Large Healing potion +1 now heals 50% of HP.<sup><a id="cite22"></a>[[22]](#ref22)</sup>
 
@@ -567,7 +639,6 @@ Created and compiled by **Demiurgs**
 
 - PC bang (Korean internet café) exclusive: free entrance to Kalima without the Lost Map.<sup><a id="cite103"></a>[[103]](#ref103), <a id="cite116"></a>[[116]](#ref116)</sup>
 - Introduction of Lucky Pouch event. Obtain a Blue Lucky Pouch by killing monsters to gain the ability to teleport to Kalima.<sup><a id="cite103"></a>[[103]](#ref103), <a id="cite116"></a>[[116]](#ref116)</sup>
-- Added Olive of Love and Potion of Love. Introduced as part of Valentine's Day event that ran from 11<sup>th</sup> February 2005 to 15<sup>th</sup> February 2005.<sup><a id="cite103"></a>[[103]](#ref103), <a id="cite116"></a>[[116]](#ref116), <a id="cite441"></a>[[441]](#ref441)</sup>
 
 **1.0? (08.03.2005):**
 
@@ -2806,4 +2877,34 @@ MU Korea (muonline.co.kr) did not use this terminology. This was just an update 
 
 - Wayback Machine - Internet Archive: https://web.archive.org/web/20261125095538/https://company.webzen.com/ko/presscenter/press/pressview?page=1&seq=7002
 
+503. <a id="ref503"></a>[^](#cite503) https://web.archive.org/web/20040515051638/http://www.muonline.co.kr/news/news/read.asp?ann__guid=1280&f_keyWord=&f_sekey=
+
+504. <a id="ref504"></a>[^](#cite504) https://web.archive.org/web/20040521220023/http://www.muonline.co.kr/news/news/read.asp?ann__guid=1268&f_keyWord=&f_sekey=
+
+505. <a id="ref505"></a>[^](#cite505) https://web.archive.org/web/20040311200940/http://www.muonline.co.kr/news/news/read.asp?ann__guid=1263&f_keyWord=&f_sekey=
+
+506. <a id="ref506"></a>[^](#cite506) https://web.archive.org/web/20040428053709/http://www.muonline.co.kr/news/news/read.asp?ann__guid=1316&f_keyWord=&f_sekey=
+
+507. <a id="ref507"></a>[^](#cite507) https://web.archive.org/web/20040308214641/http://www.muonline.co.kr/news/news/read.asp?ann__guid=1352&f_keyWord=&f_sekey=
+
+508. <a id="ref508"></a>[^](#cite508) https://web.archive.org/web/20040308002629/http://www.muonline.co.kr/news/news/read.asp?ann__guid=1391&f_keyWord=&f_sekey=
+
+509. <a id="ref509"></a>[^](#cite509) https://web.archive.org/web/20040307032834/http://www.muonline.co.kr/news/news/read.asp?ann__guid=1398&f_keyWord=&f_sekey=
+
+510. <a id="ref510"></a>[^](#cite510) https://web.archive.org/web/20040305104459/http://www.muonline.co.kr/news/news/read.asp?ann__guid=1417&f_keyWord=&f_sekey=
+
+511. <a id="ref511"></a>[^](#cite511) https://web.archive.org/web/20040420101435/http://www.muonline.co.kr/news/news/read.asp?ann__guid=1434&f_keyWord=&f_sekey=
+
+512. <a id="ref512"></a>[^](#cite512) https://web.archive.org/web/20031218182507/http://www.muonline.co.kr/news/news/read.asp?ann__guid=1465&f_keyWord=&f_sekey=
+
+513. <a id="ref513"></a>[^](#cite513) https://web.archive.org/web/20040415170305/http://www.muonline.co.kr/news/news/read.asp?ann__guid=1537&f_keyWord=&f_sekey=
+
+514. <a id="ref514"></a>[^](#cite514) https://web.archive.org/web/20040415055105/http://www.muonline.co.kr/news/news/read.asp?ann__guid=1542&f_keyWord=&f_sekey=
+
+515. <a id="ref515"></a>[^](#cite515) https://web.archive.org/web/20040414201751/http://www.muonline.co.kr/news/news/read.asp?ann__guid=1562&f_keyWord=&f_sekey=
+
+516. <a id="ref516"></a>[^](#cite516) https://web.archive.org/web/20040417231208/http://www.muonline.co.kr/news/news/read.asp?ann__guid=1561&f_keyWord=&f_sekey=
+
+517. <a id="ref517"></a>[^](#cite517) https://web.archive.org/web/20040609130354/http://muonline.co.kr/news/news/read.asp?ann__guid=1635&f_keyWord=&f_sekey=
+     
 [⬆ Back to Top](#references)
