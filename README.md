@@ -619,7 +619,7 @@ Created and compiled by **Demiurgs**
 
 **0.99.? (24.08.2004):**
 
-- Introduction of 5<sup>th</sup> character: Dark Lord (DL).<sup><a id="cite99"></a>[[99]](#ref99), <a id="cite100"></a>[[100]](#ref100), <a id="cite70"></a>[[70]](#ref70), <a id="cite453"></a>[[453]](#ref453)</sup>
+- Introduction of 5<sup>th</sup> character: Dark Lord (DL).<sup><a id="cite99"></a>[[99]](#ref99), <a id="cite100"></a>[[100]](#ref100), <a id="cite518"></a>[[518]](#ref518), <a id="cite70"></a>[[70]](#ref70), <a id="cite453"></a>[[453]](#ref453)</sup>
 
 - Added Dark Raven and Dark Horse for Dark Lord (DL).<sup><a id="cite99"></a>[[99]](#ref99), <a id="cite100"></a>[[100]](#ref100), <a id="cite70"></a>[[70]](#ref70), <a id="cite453"></a>[[453]](#ref453)</sup>
 
@@ -2906,5 +2906,7 @@ MU Korea (muonline.co.kr) did not use this terminology. This was just an update 
 516. <a id="ref516"></a>[^](#cite516) https://web.archive.org/web/20040417231208/http://www.muonline.co.kr/news/news/read.asp?ann__guid=1561&f_keyWord=&f_sekey=
 
 517. <a id="ref517"></a>[^](#cite517) https://web.archive.org/web/20040609130354/http://muonline.co.kr/news/news/read.asp?ann__guid=1635&f_keyWord=&f_sekey=
+
+518. <a id="ref518"></a>[^](#cite518) https://web.archive.org/web/20050308061605fw_/http://www.muonline.co.kr/01_muvod/s01_read.asp?Notice_Guid=20040726210215327&Notice_Section=A&Search_Code=GE&Search_Text=-
      
 [⬆ Back to Top](#references)
