@@ -43,8 +43,8 @@ Live links were preserved via **Wayback Machine - Internet Archive** if the link
 - For **MU Online Private Server** history use: **https://web.archive.org/web/20071011044049/http://forum.ragezone.com/f82/index963.html**
   - Contains the first MU Online server file release threads (except 0.74) from January 2004. Including by Akaruz, the 'Godfather' of MU Online private servers.
 
-- The first **RaGEZONE** page dedicated for MU Online: **https://web.archive.org/web/20061116033009/ragezone.com/mu/**
-  - The team (TheDeath, Tyreal, EvilEvil, MentaL) was assembled to work on 0.74 server file release.
+- The first **RaGEZONE** page dedicated to MU Online: **https://web.archive.org/web/20061116033009/ragezone.com/mu/**
+  - The team (TheDeath, Tyreal, EvilEvil and MentaL) was assembled to work on 0.74 server file release.
     
 # **AUTHOR**
 Created and compiled by **Demiurgs**
