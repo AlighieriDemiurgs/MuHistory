@@ -11,12 +11,34 @@ Live links were preserved via **Wayback Machine - Internet Archive** if the link
 - MU Korea (muonline.co.kr) website is not archivable at the moment. Therefore, live links were used as references and the patch updates were downloaded as single .mhtml file in case the website goes offline one day.
 
 # **ADDITIONAL INFORMATION**
+- For **MU Taiwan** history use: **muonline.com.tw**
+  - The content of seasons matches the corresponding seasons of MU Korea. MU Taiwan follows a delayed release schedule of seasons.
+  - 'Open Service' launch (Grand Opening) in November 2002.<sup><a id="cite523"></a>[[523]](#ref523), <a id="cite524"></a>[[524]](#ref524), <a id="cite525"></a>[[525]](#ref525)</sup>
+
+- For **MU China** history use: **muchina.com**
+  - The content of seasons matches the corresponding seasons of MU Korea. MU China follows a delayed release schedule of seasons.
+  - 'Open Service' launch (Grand Opening) on 5 February 2003.<sup><a id="cite519"></a>[[519]](#ref519)</sup>
+
 - For **Global MU Online (GMO)** history use: **https://www.muonline.com/** and **https://company.webzen.com/en/pr** and **https://muonline.webzen.com/en**
   - The content of seasons matches the corresponding seasons of MU Korea. Global MU Online (GMO) follows a delayed release schedule of seasons.
   - MuHQ (**https://muhq.com/**) can be additionally used for **Global MU Online (GMO) history**. Access it via **Wayback Machine - Internet Archive**. The forum dates back to late 2003. The website dates back to 2004.
- 
-- For **MU Japan** history use: **https://mu.pmang.jp/member/update_history/index.asp**
+  - 'Open Service' launch (Grand Opening) on 13 October 2003.<sup><a id="cite27"></a>[[27]](#ref27), <a id="cite451"></a>[[451]](#ref451), <a id="cite76"></a>[[76]](#ref76)</sup>
+
+- For **MU Japan** history use: **https://mu.pmang.jp/member/update_history/index.asp** and **gameon.co.jp**
   - The content of seasons matches the corresponding seasons of MU Korea. MU Japan follows a delayed release schedule of seasons.
+  - 'Open Service' launch (Grand Opening) on 27 February 2004.<sup><a id="cite520"></a>[[520]](#ref520)</sup>
+
+- For **MU Thailand** history use: **muonline.in.th**
+  - The content of seasons matches the corresponding seasons of MU Korea. MU Thailand follows a delayed release schedule of seasons.
+  - 'Open Service' launch (Grand Opening) on 19 April 2004.<sup><a id="cite521"></a>[[521]](#ref521)</sup>
+
+- For **MU Philippines** history use: **muonline.ph**
+  - The content of seasons matches the corresponding seasons of MU Korea. MU Philippines follows a delayed release schedule of seasons.
+  - 'Open Service' launch (Grand Opening) on 28 January 2005.<sup><a id="cite522"></a>[[522]](#ref522)</sup>
+
+- For **MU Vietnam** history use: **muonline.vn**
+  - The content of seasons matches the corresponding seasons of MU Korea. MU Vietnam follows a delayed release schedule of seasons.
+  - 'Open Service' launch (Grand Opening) in late 2005.
 
 - For **MU Online Private Server** history use: **https://web.archive.org/web/20071011044049/http://forum.ragezone.com/f82/index963.html**
   - Contains the first MU Online server file release threads (except 0.74) from January 2004. Including by Akaruz, the 'Godfather' of MU Online private servers.
@@ -2915,5 +2937,33 @@ MU Korea (muonline.co.kr) did not use this terminology. This was just an update 
 517. <a id="ref517"></a>[^](#cite517) https://web.archive.org/web/20040609130354/http://muonline.co.kr/news/news/read.asp?ann__guid=1635&f_keyWord=&f_sekey=
 
 518. <a id="ref518"></a>[^](#cite518) https://web.archive.org/web/20050308061605fw_/http://www.muonline.co.kr/01_muvod/s01_read.asp?Notice_Guid=20040726210215327&Notice_Section=A&Search_Code=GE&Search_Text=-
-     
+
+519. <a id="ref519"></a>[^](#cite519) https://company.webzen.com/ko/presscenter/press/pressview?page=578&seq=2114
+
+- Wayback Machine - Internet Archive: https://web.archive.org/save/https://company.webzen.com/ko/presscenter/press/pressview?page=578&seq=2114
+
+520. <a id="ref520"></a>[^](#cite520) https://company.webzen.com/ko/presscenter/press/pressview?page=565&seq=2177
+
+- Wayback Machine - Internet Archive: https://web.archive.org/web/20261207212209/https://company.webzen.com/ko/presscenter/press/pressview?page=565&seq=2177
+
+521. <a id="ref521"></a>[^](#cite521) https://company.webzen.com/ko/presscenter/press/pressview?page=564&seq=2185
+
+- Wayback Machine - Internet Archive: https://web.archive.org/web/20261207212537/https://company.webzen.com/ko/presscenter/press/pressview?page=564&seq=2185
+
+522. <a id="ref522"></a>[^](#cite522) https://company.webzen.com/ko/presscenter/press/pressview?page=554&seq=2233
+
+- Wayback Machine - Internet Archive: https://web.archive.org/web/20261207213503/https://company.webzen.com/ko/presscenter/press/pressview?page=554&seq=2233
+
+523. <a id="ref523"></a>[^](#cite523) https://company.webzen.com/ko/presscenter/press/pressview?page=579&seq=2107
+
+- Wayback Machine - Internet Archive: https://web.archive.org/web/20261207215418/https://company.webzen.com/ko/presscenter/press/pressview?page=579&seq=2107
+
+524. <a id="ref524"></a>[^](#cite524) https://company.webzen.com/ko/presscenter/press/pressview?page=580&seq=2104
+
+- Wayback Machine - Internet Archive: https://web.archive.org/web/20261207215452/https://company.webzen.com/ko/presscenter/press/pressview?page=580&seq=2104
+
+525. <a id="ref525"></a>[^](#cite525) https://company.webzen.com/ko/presscenter/press/pressview?page=581&seq=2096
+
+- Wayback Machine - Internet Archive: https://web.archive.org/web/20261207215539/https://company.webzen.com/ko/presscenter/press/pressview?page=581&seq=2096
+  
 [⬆ Back to Top](#references)
