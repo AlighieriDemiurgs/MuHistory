@@ -2940,7 +2940,7 @@ MU Korea (muonline.co.kr) did not use this terminology. This was just an update 
 
 519. <a id="ref519"></a>[^](#cite519) https://company.webzen.com/ko/presscenter/press/pressview?page=578&seq=2114
 
-- Wayback Machine - Internet Archive: https://web.archive.org/save/https://company.webzen.com/ko/presscenter/press/pressview?page=578&seq=2114
+- Wayback Machine - Internet Archive: https://web.archive.org/web/20261207211559/https://company.webzen.com/ko/presscenter/press/pressview?page=578&seq=2114
 
 520. <a id="ref520"></a>[^](#cite520) https://company.webzen.com/ko/presscenter/press/pressview?page=565&seq=2177
 
