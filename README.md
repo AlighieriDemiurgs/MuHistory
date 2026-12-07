@@ -15,8 +15,9 @@ Live links were preserved via **Wayback Machine - Internet Archive** if the link
   - The content of seasons matches the corresponding seasons of MU Korea. Global MU Online (GMO) follows a delayed release schedule of seasons.
   - MuHQ (**https://muhq.com/**) can be additionally used for **Global MU Online (GMO) history**. Access it via **Wayback Machine - Internet Archive**. The forum dates back to late 2003. The website dates back to 2004.
 - For **MU Online Private Server** history use: **https://web.archive.org/web/20071011044049/http://forum.ragezone.com/f82/index963.html**
-  - Contains the first MU Online server file release threads from January 2004. Including by Akaruz, the 'Godfather' of MU Online private servers.
-
+  - Contains the first MU Online server file release threads (except 0.74) from January 2004. Including by Akaruz, the 'Godfather' of MU Online private servers.
+- Apparently the first **RaGEZONE** section dedicated for MU Online: **https://web.archive.org/web/20061116033009/ragezone.com/mu/**
+  
 # **AUTHOR**
 Created and compiled by **Demiurgs**
 - Discord: **st.demiurgs**
